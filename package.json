@@ -1,0 +1,12 @@
+{
+  "name": "react-mastery-curriculum",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Comprehensive, production-ready, interview-proof React curriculum",
+  "scripts": {
+    "generate-pdf": "powershell -NoLogo -NoProfile -File ./scripts/generate-pdf.ps1"
+  },
+  "devDependencies": {
+    "md-to-pdf": "^5.2.4"
+  }
+}
